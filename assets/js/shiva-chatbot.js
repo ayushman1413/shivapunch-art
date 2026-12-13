@@ -214,3 +214,39 @@ if (chatForm && chatInput){
   }, true);
 }
 })();
+
+/* Shiva chatbot: mobile full-screen, keyboard-safe */
+(function(){
+  var panel=document.getElementById('shivaChatPanel');
+  var body=document.getElementById('shivaChatBody');
+  var input=document.getElementById('shivaChatInput');
+  if(!panel) return;
+  var mq=window.matchMedia('(max-width:767px)');
+  var vv=window.visualViewport;
+
+  function sync(){
+    var isOpen=panel.classList.contains('open') && mq.matches;
+    document.documentElement.classList.toggle('shiva-chat-open',isOpen);
+    if(!isOpen){
+      panel.style.removeProperty('--shiva-vh');
+      panel.style.removeProperty('--shiva-vt');
+      return;
+    }
+    var h=vv?vv.height:window.innerHeight;
+    var t=vv?vv.offsetTop:0;
+    panel.style.setProperty('--shiva-vh',h+'px');
+    panel.style.setProperty('--shiva-vt',t+'px');
+    if(body) body.scrollTop=body.scrollHeight;
+  }
+
+  new MutationObserver(sync).observe(panel,{attributes:true,attributeFilter:['class']});
+  if(vv){ vv.addEventListener('resize',sync); vv.addEventListener('scroll',sync); }
+  window.addEventListener('resize',sync);
+  window.addEventListener('orientationchange',sync);
+  if(input){
+    input.addEventListener('focus',function(){
+      setTimeout(function(){ sync(); window.scrollTo(0,0); },300);
+    });
+  }
+  sync();
+})();

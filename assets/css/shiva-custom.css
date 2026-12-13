@@ -4602,3 +4602,115 @@ html body .shiva-typing i{
   background:#9fb2ff !important;
   opacity:1 !important;
 }
+input[placeholder^="Ask about"],
+textarea[placeholder^="Ask about"] {
+  font-size: 16px !important;
+}
+.shiva-menu-btn{margin-right:16px!important}
+
+/* ===== Shiva chatbot: mobile full-screen (Estele style) ===== */
+@media (max-width:767px){
+  html.shiva-chat-open,
+  html.shiva-chat-open body{overflow:hidden!important;overscroll-behavior:none}
+  html.shiva-chat-open #shivaChatLauncher{display:none!important}
+
+  /* full screen panel, follows the visible viewport (keyboard safe) */
+  html body #shivaChatbot #shivaChatPanel.open{
+    position:fixed!important;left:0!important;right:0!important;bottom:auto!important;
+    top:var(--shiva-vt,0px)!important;
+    width:100%!important;max-width:none!important;
+    height:var(--shiva-vh,100dvh)!important;min-height:0!important;max-height:none!important;
+    margin:0!important;border:0!important;border-radius:0!important;
+    transform:none!important;box-sizing:border-box!important;
+    display:flex!important;flex-direction:column!important;
+    z-index:2147483000!important;overflow:hidden!important;
+  }
+
+  /* header: menu left, title center, arrow right */
+  #shivaChatPanel .shiva-chat-head{
+    position:relative!important;flex:0 0 auto!important;
+    display:flex!important;align-items:center!important;gap:0!important;
+    min-height:56px!important;
+    padding:calc(env(safe-area-inset-top,0px) + 8px) 6px 8px!important;
+  }
+  #shivaChatPanel .shiva-chat-avatar{display:none!important}
+  #shivaChatPanel .shiva-head-actions{display:contents!important}
+  #shivaChatPanel .shiva-chat-head > div:not(.shiva-chat-avatar){
+    order:2;flex:1 1 auto;min-width:0;text-align:center;
+  }
+  #shivaChatPanel .shiva-chat-head strong{
+    font-size:15px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  #shivaChatPanel .shiva-chat-head small{justify-content:center!important}
+  #shivaChatPanel .shiva-menu-btn{
+    order:1;flex:0 0 44px;width:44px!important;height:44px!important;
+    margin:0!important;padding:0!important;font-size:24px!important;
+    background:transparent!important;border:0!important;
+  }
+  #shivaChatPanel #shivaChatClose{
+    order:3;flex:0 0 44px;position:relative!important;
+    width:44px!important;height:44px!important;margin:0!important;padding:0!important;
+    font-size:0!important;background:transparent!important;border:0!important;
+  }
+  #shivaChatPanel #shivaChatClose::after{
+    content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;
+    border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;
+    transform:translate(-50%,-70%) rotate(45deg);
+  }
+  #shivaChatPanel .shiva-menu{left:8px!important;right:auto!important;top:100%!important}
+
+  /* messages take the remaining space */
+  #shivaChatPanel #shivaChatBody{
+    flex:1 1 auto!important;height:auto!important;min-height:0!important;
+    overflow-x:hidden!important;overflow-y:auto!important;
+    -webkit-overflow-scrolling:touch;padding:12px!important;
+  }
+  #shivaChatPanel .shiva-chat-actions{flex:0 0 auto!important}
+
+  /* input row: 16px font stops iOS zoom */
+  #shivaChatPanel #shivaChatForm{
+    flex:0 0 auto!important;display:flex!important;align-items:center!important;
+    gap:8px!important;width:100%!important;margin:0!important;box-sizing:border-box!important;
+    padding:8px 10px calc(env(safe-area-inset-bottom,0px) + 10px)!important;
+  }
+  #shivaChatPanel #shivaChatInput{
+    flex:1 1 auto!important;min-width:0!important;width:auto!important;
+    height:44px!important;padding:0 14px!important;border-radius:12px!important;
+    box-sizing:border-box!important;-webkit-appearance:none;appearance:none;
+  }
+  #shivaChatPanel #shivaChatForm button[type="submit"]{
+    flex:0 0 44px!important;width:44px!important;height:44px!important;
+    margin:0!important;border-radius:12px!important;
+  }
+  /* every field inside the chat (quote form too) must be 16px */
+  #shivaChatPanel input,
+  #shivaChatPanel textarea,
+  #shivaChatPanel select{font-size:16px!important}
+}
+/* No fade on mobile: closing must hide the chat instantly */
+@media (max-width:767px){
+  html body #shivaChatbot #shivaChatPanel{
+    transition:none!important;
+    animation:none!important;
+  }
+}
+/* Shiva chatbot mobile: floating card like (rounded, small margins) */
+@media (max-width:767px){
+  html body #shivaChatbot #shivaChatPanel.open{
+    left:8px!important;
+    right:8px!important;
+    width:auto!important;
+    top:calc(var(--shiva-vt,0px) + 10px)!important;
+    height:calc(var(--shiva-vh,100dvh) - 20px)!important;
+    border-radius:18px!important;
+    border:1px solid rgba(255,255,255,.08)!important;
+    box-shadow:0 14px 40px rgba(0,0,0,.35)!important;
+  }
+  #shivaChatPanel .shiva-chat-head{
+    min-height:56px!important;
+    padding:8px 6px!important;
+  }
+  #shivaChatPanel #shivaChatForm{
+    padding:8px 10px 10px!important;
+  }
+}

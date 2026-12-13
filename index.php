@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="assets/css/normalize.css" />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="assets/css/responsive.css" />
-    <link rel="stylesheet" href="assets/css/shiva-custom.css" />
+    <link rel="stylesheet" href="assets/css/shiva-custom.css?v=20261030" />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Shiva Punch Art","url":"https://shivapunchart.com/","logo":"https://shivapunchart.com/assets/img/logo.png","image":"https://shivapunchart.com/assets/img/logo.png","description":"Die maker and punching solutions for the printing and packaging industry in Mumbai: CNC and laser die, 3D emboss, foil block, braille emboss.","telephone":"+917208930779","email":"shivapunchart@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Sr.No:223, Cts-2675, Hissa-687, Kharodi Marve Road, Near Chheda Complex, Malwani, Malad (West)","addressLocality":"Mumbai","addressRegion":"Maharashtra","postalCode":"400095","addressCountry":"IN"},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"19:00"}}
 </script>
@@ -881,7 +881,7 @@
     <form class="shiva-chat-input" id="shivaChatForm"><input id="shivaChatInput" type="text" placeholder="Ask about products, quote..." autocomplete="off" /><button type="submit" aria-label="Send message"><i class="fas fa-paper-plane"></i></button></form>
   </div>
 </div>
-<script src="assets/js/modernizr.min.js"></script><script src="assets/js/jquery-3.6.0.min.js"></script><script src="assets/js/popper.min.js"></script><script src="assets/js/bootstrap.min.js"></script><script src="assets/js/owl.carousel.min.js"></script><script src="assets/js/jquery.waypoints.min.js"></script><script src="assets/js/jquery.counterup.min.js"></script><script src="assets/js/jquery.magnific-popup.min.js"></script><script src="assets/js/mixitup.min.js"></script><script src="assets/js/wow.min.js"></script><script src="assets/js/script.js"></script><script src="assets/js/mobile-menu.js"></script><script src="assets/js/shiva-chatbot.js"></script>
+<script src="assets/js/modernizr.min.js"></script><script src="assets/js/jquery-3.6.0.min.js"></script><script src="assets/js/popper.min.js"></script><script src="assets/js/bootstrap.min.js"></script><script src="assets/js/owl.carousel.min.js"></script><script src="assets/js/jquery.waypoints.min.js"></script><script src="assets/js/jquery.counterup.min.js"></script><script src="assets/js/jquery.magnific-popup.min.js"></script><script src="assets/js/mixitup.min.js"></script><script src="assets/js/wow.min.js"></script><script src="assets/js/script.js"></script><script src="assets/js/mobile-menu.js"></script><script src="assets/js/shiva-chatbot.js?v=20261030"></script>
 <script>
 (function(){
   var btn = document.querySelector('.canvas_open');

@@ -44,7 +44,7 @@ foreach ($cats as $c) {
 <link href="assets/css/normalize.css" rel="stylesheet"/>
 <link href="style.css" rel="stylesheet"/>
 <link href="assets/css/responsive.css" rel="stylesheet"/>
-<link href="assets/css/shiva-custom.css?v=1793118085" rel="stylesheet"/>
+<link href="assets/css/shiva-custom.css?v=20261030" rel="stylesheet"/>
 </head>
 <body class="shiva-compact-trust-gallery">
 <header class="header shiva-header">
@@ -229,7 +229,7 @@ foreach ($rows as $r) {
 <form class="shiva-chat-input" id="shivaChatForm"><input autocomplete="off" id="shivaChatInput" placeholder="Ask about products, quote..." type="text"/><button aria-label="Send message" type="submit"><i class="fas fa-paper-plane"></i></button></form>
 </div>
 </div>
-<script src="assets/js/modernizr.min.js"></script><script src="assets/js/jquery-3.6.0.min.js"></script><script src="assets/js/popper.min.js"></script><script src="assets/js/bootstrap.min.js"></script><script src="assets/js/owl.carousel.min.js"></script><script src="assets/js/jquery.waypoints.min.js"></script><script src="assets/js/jquery.counterup.min.js"></script><script src="assets/js/jquery.magnific-popup.min.js"></script><script src="assets/js/mixitup.min.js"></script><script src="assets/js/wow.min.js"></script><script src="assets/js/script.js"></script><script src="assets/js/mobile-menu.js"></script><script src="assets/js/shiva-chatbot.js"></script>
+<script src="assets/js/modernizr.min.js"></script><script src="assets/js/jquery-3.6.0.min.js"></script><script src="assets/js/popper.min.js"></script><script src="assets/js/bootstrap.min.js"></script><script src="assets/js/owl.carousel.min.js"></script><script src="assets/js/jquery.waypoints.min.js"></script><script src="assets/js/jquery.counterup.min.js"></script><script src="assets/js/jquery.magnific-popup.min.js"></script><script src="assets/js/mixitup.min.js"></script><script src="assets/js/wow.min.js"></script><script src="assets/js/script.js"></script><script src="assets/js/mobile-menu.js"></script><script src="assets/js/shiva-chatbot.js?v=20261030"></script>
 <div aria-hidden="true" class="sp-lightbox" id="spLightbox">
 <button aria-label="Close" class="sp-lightbox-close" id="spLbClose"><i class="fas fa-times"></i></button>
 <button aria-label="Previous" class="sp-lightbox-prev" id="spLbPrev"><i class="fas fa-arrow-left"></i></button>
