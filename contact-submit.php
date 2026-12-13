@@ -148,21 +148,50 @@ function smtpSendHtml($config, $to, $subject, $html, $replyTo, $siteName) {
 }
 
 // --- Spam protection ---
-// Honeypot: bots fill this hidden field, humans leave it empty
+// 1. JS token required: bots that POST directly without running JS are blocked
+$tok = $_POST['_tok'] ?? '';
+$formTime = (int)($_POST['_ts'] ?? 0);
+$expectedTok = base64_encode($formTime . ':spx:' . (($formTime * 7 + 4219) % 9973));
+if ($tok === '' || $formTime === 0 || $tok !== $expectedTok) {
+    jsonResponse(true, 'Your enquiry has been sent successfully.');
+}
+
+// 2. Timestamp must be 3 seconds to 2 hours old
+$age = time() - $formTime;
+if ($age < 3 || $age > 7200) {
+    jsonResponse(true, 'Your enquiry has been sent successfully.');
+}
+
+// 3. Honeypot: hidden field bots fill, humans leave empty
 if (isset($_POST['website']) && $_POST['website'] !== '') {
     jsonResponse(true, 'Your enquiry has been sent successfully.');
 }
-// Timestamp: form loaded time must be at least 3 seconds ago
-$formTime = (int)($_POST['_ts'] ?? 0);
-if ($formTime > 0 && (time() - $formTime) < 3) {
+
+// 4. Block Cyrillic / Chinese / Arabic script anywhere in submission
+$allText = implode(' ', array_values($_POST));
+if (preg_match('/[\x{0400}-\x{04FF}\x{4E00}-\x{9FFF}\x{0600}-\x{06FF}]/u', $allText)) {
     jsonResponse(true, 'Your enquiry has been sent successfully.');
 }
-// Block Cyrillic / Chinese / Arabic script in name, subject, message (Indian business)
-$spamText = ($_POST['name'] ?? '') . ' ' . ($_POST['subject'] ?? '') . ' ' . ($_POST['message'] ?? '');
-if (preg_match('/[\x{0400}-\x{04FF}\x{4E00}-\x{9FFF}\x{0600}-\x{06FF}]/u', $spamText)) {
+
+// 5. Block URLs in name field
+if (preg_match('/https?:\/\/|www\./i', $_POST['name'] ?? '')) {
     jsonResponse(true, 'Your enquiry has been sent successfully.');
 }
-// Rate limit: max 5 submissions per IP per hour
+
+// 6. Block gibberish messages (random consonant clusters = bot-generated text)
+$msg = $_POST['message'] ?? '';
+if (strlen($msg) > 5 && strlen($msg) < 200) {
+    $words = preg_split('/\s+/', trim($msg));
+    $gibCount = 0;
+    foreach ($words as $w) {
+        if (strlen($w) >= 4 && preg_match('/^[bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ0-9]{4,}$/', $w)) $gibCount++;
+    }
+    if (count($words) > 0 && $gibCount / count($words) > 0.5) {
+        jsonResponse(true, 'Your enquiry has been sent successfully.');
+    }
+}
+
+// 7. Rate limit: max 3 submissions per IP per hour
 $rateLimitDir = sys_get_temp_dir() . '/shiva_rate_limit';
 if (!is_dir($rateLimitDir)) @mkdir($rateLimitDir, 0755, true);
 $ipHash = md5($_SERVER['REMOTE_ADDR'] ?? '0.0.0.0');
@@ -170,7 +199,7 @@ $rateFile = $rateLimitDir . '/' . $ipHash;
 $rateData = is_file($rateFile) ? json_decode(file_get_contents($rateFile), true) : [];
 $rateData = is_array($rateData) ? $rateData : [];
 $rateData = array_filter($rateData, function($t) { return $t > time() - 3600; });
-if (count($rateData) >= 5) {
+if (count($rateData) >= 3) {
     jsonResponse(false, 'Too many submissions. Please try again later.', 429);
 }
 $rateData[] = time();

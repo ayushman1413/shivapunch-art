@@ -3,7 +3,9 @@ $(function() {
   var formMessages = $('.ajax-response');
   var loader = $('.shiva-form-loading');
   if (!form.length) return;
-  form.find('input[name="_ts"]').val(Math.floor(Date.now()/1000));
+  var ts = Math.floor(Date.now()/1000);
+  form.find('input[name="_ts"]').val(ts);
+  form.find('input[name="_tok"]').val(btoa(ts+':spx:'+((ts*7+4219)%9973)));
 
   form.on('input', 'input[name="phone"]', function(){
     this.value = this.value.replace(/\D/g,'').slice(0,10);

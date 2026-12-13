@@ -24,7 +24,7 @@ include "common/header.php";
                         <div class="contact-form">
                             <h2>Get In Touch</h2>
                             <form id="contact-form" action="contact-submit.php" method="POST" novalidate>
-                            <input type="hidden" name="service" value="General Enquiry"><input type="hidden" name="source" value="Contact-page"><input type="hidden" name="_ts" value=""><div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+                            <input type="hidden" name="service" value="General Enquiry"><input type="hidden" name="source" value="Contact-page"><input type="hidden" name="_ts" value=""><input type="hidden" name="_tok" value=""><div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
                                 <div class="row">
                                     <div class="col-md-6">
                                         <div class="single-input">
