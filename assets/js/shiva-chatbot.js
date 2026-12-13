@@ -102,8 +102,10 @@ document.head.appendChild(st3);
     wrap.innerHTML='<input id="spqName" placeholder="Your name" /><input id="spqPhone" placeholder="Phone number" inputmode="tel" /><input id="spqEmail" placeholder="Email address" type="email" /><textarea id="spqReq" placeholder="Tell us your requirement"></textarea><button type="button" id="spqSend">Send Enquiry</button>';
     body.appendChild(wrap); scrollDown();
     wrap.querySelector('#spqSend').addEventListener('click',function(){
+      var btn=this; if(btn.disabled)return;
       const n=wrap.querySelector('#spqName').value.trim(),p=wrap.querySelector('#spqPhone').value.trim(),e=wrap.querySelector('#spqEmail').value.trim(),r=wrap.querySelector('#spqReq').value.trim();
       if(!n||!p||!r){add('Please enter your name, phone number and requirement.');return;}
+      btn.disabled=true; btn.style.opacity='.5';
       const subject=encodeURIComponent('Website Quote Enquiry - '+n); const msg=encodeURIComponent('Name: '+n+'\nPhone: '+p+'\nEmail: '+e+'\nRequirement: '+r);
       add('Your enquiry details are ready. Opening email…'); setTimeout(()=>{window.location.href='mailto:shivapunchart@gmail.com?subject='+subject+'&body='+msg;},250);
     });
