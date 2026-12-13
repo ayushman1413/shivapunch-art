@@ -3149,7 +3149,7 @@ section.hero-banner-area.shiva-auto-hero.shiva-hero-compact.shiva-slide-5{
   }
 }
 /* ===== ADVANCED SHIVA PUNCH CHATBOT ===== */
-.shiva-chat-head{background:linear-gradient(135deg,var(--sp-navy),#21366a)!important}.shiva-chat-actions button{transition:transform .15s ease,background .15s ease,border-color .15s ease}.shiva-chat-actions button:hover{transform:translateY(-1px);border-color:#b8c5e8;background:#f4f6ff}.shiva-chat-input input{font-family:inherit}.shiva-chat-input button{background:var(--sp-blue)!important}.shiva-typing{display:flex!important;gap:4px;align-items:center;width:36px}.shiva-typing span{width:5px;height:5px;border-radius:50%;background:#9aa7ba;animation:spTyping 1s infinite}.shiva-typing span:nth-child(2){animation-delay:.15s}.shiva-typing span:nth-child(3){animation-delay:.3s}@keyframes spTyping{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-2px)}}.shiva-product-chat-list{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 8px}.shiva-product-chat-list a{padding:5px 6px;border:1px solid #e0e6ef;border-radius:7px;background:#fff;color:#263b80!important;font-size:8.5px;line-height:1.25;text-decoration:none}.shiva-product-chat-list a:hover{background:#f0f3ff}.shiva-quote-box{background:#fff;border:1px solid #e0e6ef;border-radius:10px;padding:8px;margin-bottom:8px}.shiva-quote-box input,.shiva-quote-box textarea{width:100%;box-sizing:border-box;border:1px solid #dfe5ee;border-radius:7px;padding:7px 8px;margin-bottom:6px;font:inherit;font-size:9px;outline:none}.shiva-quote-box textarea{min-height:48px;resize:vertical}.shiva-quote-box input:focus,.shiva-quote-box textarea:focus{border-color:#8998d9}.shiva-quote-box button{width:100%;border:0;border-radius:7px;padding:8px;background:var(--sp-blue);color:#fff;font-size:9px;font-weight:800;cursor:pointer}.shiva-quote-box button:hover{filter:brightness(1.06)}
+.shiva-chat-head{background:linear-gradient(135deg,var(--sp-navy),#21366a)!important}.shiva-chat-actions button{transition:transform .15s ease,background .15s ease,border-color .15s ease}.shiva-chat-actions button:hover{transform:translateY(-1px);border-color:#b8c5e8;background:#f4f6ff}.shiva-chat-input input{font-family:inherit}.shiva-chat-input button{background:var(--sp-blue)!important}.shiva-typing{display:flex!important;gap:4px;align-items:center;width:36px}.shiva-typing span{width:5px;height:5px;border-radius:50%;background:#9aa7ba;animation:spTyping 1s infinite}.shiva-typing span:nth-child(2){animation-delay:.15s}.shiva-typing span:nth-child(3){animation-delay:.3s}@keyframes spTyping{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-2px)}}.shiva-product-chat-list{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 0 8px}.shiva-product-chat-list a{padding:5px 6px;border:1px solid #e0e6ef;border-radius:7px;background:#fff;color:#263b80!important;font-size:8.5px;line-height:1.25;text-decoration:none}.shiva-product-chat-list a:hover{background:#f0f3ff}.shiva-quote-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:10px;margin-bottom:8px}.shiva-quote-box input,.shiva-quote-box textarea{width:100%;box-sizing:border-box;border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:9px 11px;margin-bottom:7px;font:inherit;font-size:12px;outline:none;background:rgba(255,255,255,.08);color:#fff}.shiva-quote-box input::placeholder,.shiva-quote-box textarea::placeholder{color:#8fa0bb}.shiva-quote-box textarea{min-height:56px;resize:vertical}.shiva-quote-box input:focus,.shiva-quote-box textarea:focus{border-color:rgba(54,91,235,.6)}.shiva-quote-box button{width:100%;border:0;border-radius:10px;padding:10px;background:linear-gradient(135deg,#3154e5,#1737c9);color:#fff;font-size:12px;font-weight:700;cursor:pointer;transition:filter .15s}.shiva-quote-box button:hover{filter:brightness(1.1)}.shiva-quote-box button:disabled{opacity:.5;cursor:default}
 @media(max-width:575px){.shiva-chat-panel{width:min(318px,calc(100vw - 18px));right:-2px}.shiva-chat-body{height:180px}.shiva-product-chat-list{grid-template-columns:1fr 1fr}.shiva-chat-actions{grid-template-columns:1fr 1fr}}
 
 /* Footer logo visibility fix: keep the exact same logo size, only improve the light tagline visibility on the dark footer. */
@@ -3323,10 +3323,10 @@ section.hero-banner-area.shiva-auto-hero.shiva-hero-compact.shiva-slide-5{
 }
 .shiva-chat-head strong{font-size:13px!important}.shiva-chat-head small{font-size:9.5px!important;color:#d5def0!important}
 .shiva-chat-head button{width:32px;height:32px;border-radius:10px;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.12)!important}
-.shiva-chat-body{height:220px!important;padding:13px!important;background:linear-gradient(180deg,#101e37,#0d1930)!important}
-.shiva-bubble{font-size:11px!important;border-radius:13px!important;padding:9px 11px!important;box-shadow:0 4px 14px rgba(0,0,0,.08)}
-.shiva-bubble.bot{background:rgba(255,255,255,.075)!important;border:1px solid rgba(255,255,255,.10)!important;color:#eaf0fb!important}
-.shiva-bubble.user{background:linear-gradient(135deg,#2747d6,#1737c9)!important;color:#fff!important}
+.shiva-chat-body{height:280px!important;padding:14px!important;background:linear-gradient(180deg,#101e37,#0d1930)!important}
+.shiva-bubble{font-size:12.5px!important;line-height:1.5!important;border-radius:14px!important;padding:10px 13px!important;box-shadow:0 4px 14px rgba(0,0,0,.08);word-break:break-word!important}
+.shiva-bubble.bot{background:rgba(255,255,255,.075)!important;border:1px solid rgba(255,255,255,.10)!important;color:#eaf0fb!important;border-radius:4px 14px 14px 14px!important}
+.shiva-bubble.user{background:linear-gradient(135deg,#2747d6,#1737c9)!important;color:#fff!important;border-radius:14px 14px 4px 14px!important}
 .shiva-chat-actions{padding:10px!important;background:#0f1b31;border-top:1px solid rgba(255,255,255,.08)}
 .shiva-chat-actions button,.shiva-chat-actions a{background:rgba(255,255,255,.055)!important;color:#e8eef9!important;border-color:rgba(255,255,255,.10)!important;border-radius:10px!important}
 .shiva-chat-actions button:hover,.shiva-chat-actions a:hover{background:rgba(54,91,235,.20)!important;border-color:rgba(54,91,235,.48)!important;color:#fff!important}
@@ -4713,4 +4713,87 @@ textarea[placeholder^="Ask about"] {
   #shivaChatPanel #shivaChatForm{
     padding:8px 10px 10px!important;
   }
+
+  /* ---- Responsive chat bubbles & UI ---- */
+  #shivaChatPanel .shiva-bubble{
+    font-size:13px!important;line-height:1.55!important;
+    padding:10px 14px!important;border-radius:16px!important;
+    max-width:82%!important;word-break:break-word!important;
+  }
+  #shivaChatPanel .shiva-bubble.bot{
+    border-radius:4px 16px 16px 16px!important;
+  }
+  #shivaChatPanel .shiva-bubble.user{
+    border-radius:16px 16px 4px 16px!important;
+  }
+  #shivaChatPanel .shiva-col{max-width:88%!important}
+  #shivaChatPanel .shiva-meta{font-size:10px!important;margin-top:4px!important}
+  #shivaChatPanel .shiva-avatar{width:30px!important;height:30px!important;flex:0 0 30px!important}
+  #shivaChatPanel .shiva-row{margin:10px 0!important;gap:8px!important}
+
+  /* Quote form responsive */
+  #shivaChatPanel .shiva-quote-box{
+    padding:12px!important;border-radius:14px!important;
+    background:rgba(255,255,255,.06)!important;
+    border:1px solid rgba(255,255,255,.12)!important;
+    margin:6px 0 10px!important;
+  }
+  #shivaChatPanel .shiva-quote-box input,
+  #shivaChatPanel .shiva-quote-box textarea{
+    padding:10px 12px!important;font-size:14px!important;
+    border-radius:10px!important;margin-bottom:8px!important;
+    background:rgba(255,255,255,.08)!important;color:#fff!important;
+    border:1px solid rgba(255,255,255,.15)!important;
+  }
+  #shivaChatPanel .shiva-quote-box input::placeholder,
+  #shivaChatPanel .shiva-quote-box textarea::placeholder{
+    color:#8fa0bb!important;
+  }
+  #shivaChatPanel .shiva-quote-box input:focus,
+  #shivaChatPanel .shiva-quote-box textarea:focus{
+    border-color:rgba(54,91,235,.6)!important;
+    outline:none!important;
+  }
+  #shivaChatPanel .shiva-quote-box textarea{min-height:70px!important}
+  #shivaChatPanel .shiva-quote-box button{
+    padding:12px!important;font-size:14px!important;font-weight:700!important;
+    border-radius:10px!important;
+    background:linear-gradient(135deg,#3154e5,#1737c9)!important;
+  }
+
+  /* Product list responsive */
+  #shivaChatPanel .shiva-product-chat-list{
+    grid-template-columns:1fr!important;gap:5px!important;
+    margin:4px 0 10px!important;
+  }
+  #shivaChatPanel .shiva-product-chat-list a{
+    padding:9px 12px!important;font-size:12px!important;
+    border-radius:10px!important;
+  }
+
+  /* Link row responsive */
+  #shivaChatPanel .shiva-chat-link-row{margin:4px 0 10px!important}
+  #shivaChatPanel .shiva-chat-link-row a{
+    padding:10px 14px!important;font-size:12px!important;
+    border-radius:10px!important;font-weight:700!important;
+  }
+
+  /* Action buttons responsive */
+  #shivaChatPanel .shiva-chat-actions{
+    padding:10px 12px!important;gap:8px!important;
+  }
+  #shivaChatPanel .shiva-chat-actions button,
+  #shivaChatPanel .shiva-chat-actions a{
+    padding:10px 8px!important;font-size:11px!important;
+    border-radius:12px!important;
+  }
+
+  /* WhatsApp bar */
+  #shivaChatPanel .shiva-chat-whatsapp{
+    margin:0 12px 10px!important;padding:10px!important;
+    border-radius:12px!important;font-size:12px!important;
+  }
+
+  /* Day marker */
+  #shivaChatPanel .shiva-day{font-size:11px!important;margin:12px 0!important}
 }
